@@ -1,1 +1,1 @@
-Welcome to the EEL873LojaDeFlores wiki!
+Bem vindo a Wiki do projeto do gerenciador de loja de flores
