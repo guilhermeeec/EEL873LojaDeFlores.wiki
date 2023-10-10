@@ -1,0 +1,1 @@
+Essa wiki é relativa a toda a documentação e trabalhos relacionados ao sistema de gerenciamento de loja de flores, trabalho da disciplina de engenharia de software. 
